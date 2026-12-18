@@ -1,0 +1,27 @@
+# Sandbox deployment on MS-COL-MCP-RHEL-01.
+# Manual deploy: git pull && docker compose -f docker-compose.beta.yml up -d --build
+name: netbox-mcp-beta
+services:
+  netbox-mcp-beta:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: netbox-mcp:beta
+    container_name: netbox-mcp-beta
+    restart: unless-stopped
+    ports:
+      - "4012:3012"
+    env_file:
+      - .env.beta
+    volumes:
+      - netbox_state_beta:/data
+    security_opt:
+      - no-new-privileges:true
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "5"
+
+volumes:
+  netbox_state_beta:

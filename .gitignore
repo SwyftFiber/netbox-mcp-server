@@ -1,3 +1,9 @@
+# Environment / secret files
+.env
+.env.*
+!.env.example
+.envrc
+
 # Python
 __pycache__/
 *.py[cod]
@@ -23,7 +29,6 @@ share/python-wheels/
 MANIFEST
 
 # Virtual Environments
-.env
 .venv
 env/
 venv/
@@ -67,9 +72,6 @@ dmypy.json
 .ipynb_checkpoints
 
 # Environment variables
-.env
-.env.local
-.env.*.local
 
 # Logs
 *.log
