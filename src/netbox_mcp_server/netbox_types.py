@@ -304,6 +304,66 @@ NETBOX_OBJECT_TYPES = {
         "name": "Subscription",
         "endpoint": "extras/subscriptions",
     },
+    "netbox_branching.branch": {
+        "name": "Branch",
+        "endpoint": "plugins/branching/branches",
+    },
+    "netbox_branching.branchevent": {
+        "name": "BranchEvent",
+        "endpoint": "plugins/branching/branch-events",
+    },
+    "netbox_branching.changediff": {
+        "name": "ChangeDiff",
+        "endpoint": "plugins/branching/changes",
+    },
+    "netbox_routing.staticroute": {
+        "name": "StaticRoute",
+        "endpoint": "plugins/routing/routes/static",
+    },
+    "netbox_routing.bgprouter": {
+        "name": "BGPRouter",
+        "endpoint": "plugins/routing/bgp/router",
+    },
+    "netbox_routing.bgppeer": {
+        "name": "BGPPeer",
+        "endpoint": "plugins/routing/bgp/peer",
+    },
+    "netbox_routing.isisinstance": {
+        "name": "ISISInstance",
+        "endpoint": "plugins/routing/isis/instance",
+    },
+    "netbox_routing.isisinterface": {
+        "name": "ISISInterface",
+        "endpoint": "plugins/routing/isis/interface",
+    },
+    "netbox_routing.ospfinstance": {
+        "name": "OSPFInstance",
+        "endpoint": "plugins/routing/ospf/instance",
+    },
+    "netbox_routing.prefixlist": {
+        "name": "PrefixList",
+        "endpoint": "plugins/routing/objects/prefix-list",
+    },
+    "netbox_routing.routemap": {
+        "name": "RouteMap",
+        "endpoint": "plugins/routing/objects/route-map",
+    },
+    "netbox_custom_objects.customobjecttype": {
+        "name": "CustomObjectType",
+        "endpoint": "plugins/custom-objects/custom-object-types",
+    },
+    "netbox_custom_objects.customobjecttypefield": {
+        "name": "CustomObjectTypeField",
+        "endpoint": "plugins/custom-objects/custom-object-type-fields",
+    },
+    "netbox_topology_views.coordinategroup": {
+        "name": "CoordinateGroup",
+        "endpoint": "plugins/netbox_topology_views/coordinate-groups",
+    },
+    "netbox_topology_views.coordinate": {
+        "name": "Coordinate",
+        "endpoint": "plugins/netbox_topology_views/coordinate",
+    },
     "extras.tableconfig": {
         "name": "TableConfig",
         "endpoint": "extras/table-configs",
