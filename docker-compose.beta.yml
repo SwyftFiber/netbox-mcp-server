@@ -15,6 +15,8 @@ services:
       - .env.beta
     volumes:
       - netbox_state_beta:/data
+    command:
+      - --enable-plugin-discovery
     security_opt:
       - no-new-privileges:true
     logging:
